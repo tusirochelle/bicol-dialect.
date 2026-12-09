@@ -1,0 +1,16 @@
+transformers
+datasets
+peft
+accelerate
+sentencepiece
+sacrebleu
+evaluate
+pandas
+openpyxl
+matplotlib
+scikit-learn
+fastapi
+uvicorn
+torch
+pyngrok
+nbformat

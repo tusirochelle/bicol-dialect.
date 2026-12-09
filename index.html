@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bikol Dialect Translator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="container">
+  <header>
+    <h1>​🌐 Bikol Dialect Translator</h1>
+    <p>English to Bato and Caramoran</p>
+  </header>
+
+  <section class="toolbar">
+    <label>Target dialect
+      <select id="dialect">
+        <option value="Bato">Bato</option>
+        <option value="Caramoran">Caramoran</option>
+      </select>
+    </label>
+    <div class="server" id="serverStatus">Checking backend...</div>
+  </section>
+
+  <section class="columns">
+    <div class="panel">
+      <label for="sourceText">English input</label>
+      <textarea id="sourceText" maxlength="5000" placeholder="Type your English sentence here..."></textarea>
+      <button id="translateBtn">Translate</button>
+    </div>
+    <div class="panel">
+      <label for="translatedText">Bikol translation</label>
+      <textarea id="translatedText" readonly placeholder="Your translation will appear here..."></textarea>
+      <button class="secondary" id="copyBtn">Copy translation</button>
+    </div>
+  </section>
+
+  <section class="stats">
+    <span>Confidence: <b id="confidence">Not available</b></span>
+    <span>Inference time: <b id="latency">—</b></span>
+  </section>
+
+  <section class="panel feedback">
+    <label for="correction">Suggested correct translation (optional)</label>
+    <textarea id="correction" placeholder="Enter a correction if you know one..."></textarea>
+    <button class="warning" id="feedbackBtn">Submit feedback</button>
+  </section>
+  <p id="status" role="status"></p>
+  <footer>Low-Resource Bikol Neural Machine Translation · Phase 3</footer>
+</main>
+<script src="/static/script.js"></script>
+</body>
+</html>
